@@ -1,0 +1,24 @@
+# === C# (.NET) ===
+bin/
+obj/
+*.user
+*.suo
+*.dll
+*.pdb
+*.cache
+*.log
+
+# Rider & VS Code
+.idea/
+.vscode/
+
+# === Node / React ===
+node_modules/
+build/
+dist/
+.env
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
